@@ -1,34 +1,37 @@
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
+import DrawnIcon from "../AnimatedIcons/DrawnIcon";
 
 export const CaparaoTerroir = () => {
+  const { t } = useTranslation();
   const terroirMetrics = [
     {
       value: "1.350m - 1.450m",
-      label: "Altitude Extrema (MASL)",
+      label: t("terroir.altitudeLabel", "Altitude Extrema (MASL)"),
       detail:
-        "Maturação lenta que desenvolve açúcares complexos e acidez cítrica málica equilibrada.",
-      icon: "altitude",
+        t("terroir.altitudeVal", "Maturação lenta que desenvolve açúcares complexos e acidez cítrica málica equilibrada."),
+      icon: "altitude" as const,
     },
     {
       value: "100% Arábica",
-      label: "Botânica Nobre de Montanha",
+      label: t("terroir.solarLabel", "Botânica Nobre de Montanha"),
       detail:
-        "Variedades premiadas Catuaí Vermelho 144, Arara Amarelo e seleções raras do Caparaó.",
-      icon: "psychiatry",
+        t("terroir.solarVal", "Variedades premiadas Catuaí Vermelho 144, Arara Amarelo e seleções raras do Caparaó."),
+      icon: "botanica" as const,
     },
     {
       value: "12°C - 24°C",
-      label: "Amplitude Térmica",
+      label: t("terroir.soilLabel", "Amplitude Térmica"),
       detail:
-        "Noites frias da Serra combinadas com dias ensolarados para fixação máxima de óleos aromáticos.",
-      icon: "thermostat",
+        t("terroir.soilVal", "Noites frias da Serra combinadas com dias ensolarados para fixação máxima de óleos aromáticos."),
+      icon: "thermostat" as const,
     },
     {
       value: "Solo Granítico",
-      label: "Mineralidade Vulcânica",
+      label: t("terroir.harvestLabel", "Mineralidade Vulcânica"),
       detail:
-        "Drenagem natural perfeita e solos minerais que transferem pureza e finalização persistente.",
-      icon: "volcano",
+        t("terroir.harvestVal", "Drenagem natural perfeita e solos minerais que transferem pureza e finalização persistente."),
+      icon: "volcano" as const,
     },
   ];
 
@@ -39,26 +42,41 @@ export const CaparaoTerroir = () => {
     >
       <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8 pb-8 border-b border-white/10">
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 1.2, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
+          className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8 pb-8 border-b border-white/10"
+        >
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-3">
               <span className="w-2.5 h-2.5 bg-gold-bright" />
               <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold-bright font-bold">
-                Geografia Sagrada do Café
+                {t("terroir.badge", "Geografia Sagrada do Café")}
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl text-paper-cream font-normal">
-              O Terroir das Alturas do <span className="italic text-gold-bright">Caparaó</span>
+              {t("terroir.title", "O Terroir das Alturas do")}{" "}
+              <span className="italic text-gold-bright">Caparaó</span>
             </h2>
           </div>
           <p className="font-sans text-xs sm:text-sm text-paper-sand/70 max-w-md font-light leading-relaxed">
-            Localizado na divisa entre o Espírito Santo e Minas Gerais, o Caparaó abriga o Pico da
-            Bandeira e um dos ecossistemas de cafeicultura de montanha mais reverenciados do planeta.
+            {t(
+              "terroir.subtitle",
+              "Localizado na divisa entre o Espírito Santo e Minas Gerais, o Caparaó abriga o Pico da Bandeira e um dos ecossistemas de cafeicultura de montanha mais reverenciados do planeta."
+            )}
           </p>
-        </div>
+        </motion.div>
 
         {/* Big Terroir Visual Banner with Inset Coordinates */}
-        <div className="relative overflow-hidden border border-white/10 mb-12 aspect-[16/9] sm:aspect-[21/9] bg-[#161311] group">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 1.3, delay: 0.45, ease: [0.16, 1, 0.3, 1] }}
+          className="relative overflow-hidden border border-white/10 mb-12 aspect-[16/9] sm:aspect-[21/9] bg-[#161311] group"
+        >
           <img
             src="/images/fundoFeature.webp"
             alt="Paisagem panorâmica das lavouras de altitude do Caparaó"
@@ -92,23 +110,23 @@ export const CaparaoTerroir = () => {
               </div>
             </div>
           </div>
-        </div>
+        </motion.div>
 
         {/* 4 Terroir Pillar Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {terroirMetrics.map((item, idx) => (
             <motion.div
               key={idx}
-              initial={{ opacity: 0, y: 15 }}
+              initial={{ opacity: 0, y: 22 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: idx * 0.1, duration: 0.5 }}
-              className="p-6 bg-[#161311] border border-white/10 hover:border-gold-bright/50 transition-colors flex flex-col justify-between"
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{ delay: 0.55 + idx * 0.18, duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
+              className="p-6 bg-[#161311] border border-white/10 hover:border-gold-bright/40 transition-all duration-500 flex flex-col justify-between group"
             >
               <div>
-                <span className="material-symbols-outlined text-[24px] text-gold-bright mb-4">
-                  {item.icon}
-                </span>
+                <div className="mb-4 text-gold-bright group-hover:scale-105 transition-transform duration-500">
+                  <DrawnIcon name={item.icon} delay={0.8 + idx * 0.18} duration={2.4} className="w-8 h-8 text-gold-bright" />
+                </div>
                 <span className="font-mono text-[10px] uppercase tracking-widest text-gold-bright block mb-1">
                   {item.label}
                 </span>

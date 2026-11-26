@@ -1,23 +1,191 @@
 {
-  "header": {
-    "home": "START",
-    "products": "PRODUKTE",
-    "kits": "SETS",
-    "about": "ÜBER UNS",
-    "policies": "RICHTLINIEN",
-    "contact": "KONTAKT",
-    "hello": "Hallo",
-    "user": "Benutzer",
-    "logout": "Abmelden",
+  "common": {
+    "currency": "EUR",
+    "addToCart": "In den Warenkorb",
+    "buyNow": "Jetzt Kaufen",
+    "viewProduct": "Details Anzeigen",
+    "loading": "Laden...",
+    "close": "Schließen",
+    "back": "Zurück",
+    "explore": "Entdecken",
+    "learnMore": "Mehr Erfahren",
+    "readMore": "Weiterlesen",
+    "points": "Punkte",
+    "scaPoints": "SCA Punkte",
+    "limited": "Limitierte Auflage",
+    "inStock": "Vorrätig",
+    "outOfStock": "Ausverkauft",
+    "whatsappConcierge": "Concierge Kontaktieren",
+    "filter": "Filtern",
+    "all": "Alle"
+  },
+  "nav": {
+    "home": "Start",
+    "products": "Kaffees & Kollektion",
+    "kits": "Sets & Geschenke",
+    "about": "Unsere Geschichte",
+    "contact": "Atelier & Kontakt",
+    "policies": "Richtlinien",
     "login": "Anmelden",
-    "register": "Registrieren",
-    "quickContact": "Schnellkontakt"
+    "account": "Konto",
+    "logout": "Abmelden",
+    "searchPlaceholder": "Kaffees, Zubereitung, Noten suchen...",
+    "searchTitle": "Katalog Durchsuchen",
+    "bag": "Warenkorb",
+    "emptyBag": "Ihr Warenkorb ist leer",
+    "checkout": "Zur Kasse",
+    "soundActive": "Atelier Soundscape: Aktiv",
+    "soundPaused": "Atelier Soundscape: Pausiert",
+    "menuTitle": "Architektonische Navigation",
+    "menuSubtitle": "Atelier KDS Caparaó",
+    "selectLanguage": "Sprache / Language",
+    "selectRegion": "Region Auswählen",
+    "items": {
+      "cafes": {
+        "title": "Spezialitätenkaffees",
+        "subtitle": "Seltene Bohnen & Röstungen der Ernte 2024/2025"
+      },
+      "kits": {
+        "title": "Sets & Erlebnisse",
+        "subtitle": "Exklusive Verkostungs- und Geschenk-Kollektionen"
+      },
+      "lab": {
+        "title": "Brew Lab & Methoden",
+        "subtitle": "Zubereitungs-Guide, Mahlgrade & Wissenschaftliche Präzision"
+      },
+      "terroir": {
+        "title": "Caparaó Terroir",
+        "subtitle": "Pico da Bandeira, 1.400m Höhe & Einzigartiges Klima"
+      },
+      "manifesto": {
+        "title": "Manifest & Geschichte",
+        "subtitle": "Über ein halbes Jahrhundert Tradition seit 1969"
+      },
+      "concierge": {
+        "title": "Atelier Concierge",
+        "subtitle": "Private Beratung für Kaffee & Events"
+      }
+    }
   },
   "hero": {
-    "title_part1": "Entdecke die Welt der ",
-    "title_highlight": "Spezialitätenkaffees",
-    "subtitle": "Ein einzigartiges sensorisches Erlebnis. Single-Origin-Kaffees, sorgfältig angebaut und präzise geröstet.",
-    "explore": "Kaffees Entdecken",
-    "history": "Unsere Geschichte"
+    "provenanceOrigin": "HERKUNFT: PEQUIÁ, IÚNA — ES, BRASILIEN",
+    "provenanceTerroir": "TERROIR PICO DA BANDEIRA // 1.400M MASL",
+    "provenanceHarvest": "ERNTE 2024/2025 • LIMITIERTE CHARGEN",
+    "eyebrow": "Atelier & Handwerkliche Rösterei",
+    "since": "// SEIT 1969",
+    "titlePart1": "Die Vornehmheit des Hochlandkaffees",
+    "titlePart2": "aus Caparaó.",
+    "subtitle": "Angebaut an den Hängen des Pico da Bandeira von der Familie Dutra. Handgepflückte Spitzenbohnen über 1.350m mit SCA-Bewertungen von 86 bis 88,5+ Punkten, schonend geröstet mit wissenschaftlicher Präzision.",
+    "ctaHarvest": "Erntekaffees Entdecken",
+    "ctaTerroir": "Terroir Erkunden",
+    "metrics": {
+      "altitude": {
+        "label": "01. Terroir & Höhe",
+        "val": "1.350m — 1.450m",
+        "sub": "Pequiá, Iúna • Caparaó"
+      },
+      "sca": {
+        "label": "02. SCA Bewertung",
+        "val": "86 bis 88,5+ Punkte",
+        "sub": "Q-Grader Kuration"
+      },
+      "process": {
+        "label": "03. Prozess & Ernte",
+        "val": "Selektive Ernte",
+        "sub": "Hochbeete / African Beds"
+      },
+      "roast": {
+        "label": "04. Röstprofil",
+        "val": "Mittelhell",
+        "sub": "Wöchentliche Röstungen"
+      }
+    }
+  },
+  "brandStatement": {
+    "tagline": "Atelier-Manifest // 1969",
+    "titlePart1": "Mehr als Kaffee. Eine in den Bergen verwurzelte Tradition",
+    "titlePart2": "seit 1969.",
+    "narrative": "Wir laden Sie ein zu entschleunigen und das Werk von über 50 Jahren Hingabe an den Spezialitätenkaffee zu genießen. Jede Tasse zelebriert die Reinheit des Caparaó-Gebirges.",
+    "ctaCatalog": "Ganze Kollektion Entdecken",
+    "ctaConcierge": "Mit Concierge Sprechen"
+  },
+  "terroir": {
+    "badge": "Vulkanischer Ursprung & Extreme Höhe",
+    "title": "Das Heiligtum von Caparaó",
+    "subtitle": "Kristallklare Quellen, Morgennebel und kühle Nächte auf über 1.400m begünstigen eine unvergleichlich langsame Reifung.",
+    "altitudeLabel": "Durchschnittshöhe",
+    "altitudeVal": "1.400 Meter",
+    "solarLabel": "Sonne & Wind",
+    "solarVal": "Ost- / Südosthang",
+    "soilLabel": "Boden & Mikroklima",
+    "soilVal": "Reich an seltenen Mineralien",
+    "harvestLabel": "Ernte",
+    "harvestVal": "Schonende Handlese"
+  },
+  "signature": {
+    "badge": "Reserve-Auslese",
+    "title": "Signatur-Kollektion",
+    "subtitle": "Exklusive Mikrolots mit vielschichtigen, international prämierten Geschmacksprofilen.",
+    "filterAll": "Alle Chargen",
+    "filterCans": "Sammeldosen",
+    "filterDrip": "Drip Coffee",
+    "filterCapsules": "Edelkapseln",
+    "filterKits": "Verkostungs-Sets",
+    "viewDetails": "Aromaprofil Ansehen",
+    "quickAdd": "In den Warenkorb"
+  },
+  "story": {
+    "badge": "Unser Erbe",
+    "title": "Drei Generationen im Einklang mit der Natur",
+    "p1": "Die Geschichte von KDS ist eng verwoben mit der Entwicklung des brasilianischen Bergkaffees. Seit 1969 bewirtschaftet unsere Familie die steilen Hänge des Caparaó mit fester Überzeugung: Spitzenqualität duldet keine Kompromisse.",
+    "p2": "Jede Charge entstammt selektiver Handlese, schonender Trocknung auf belüfteten Hochbeeten und präziser Röstung, die das sortenreine Terroir bewahrt."
+  },
+  "brewLab": {
+    "badge": "Wissenschaft der Extraktion",
+    "title": "Atelier Brew Lab",
+    "subtitle": "Kalibrieren Sie Mahlgrad, Wassertemperatur und Zeit für außergewöhnliche Aromen in der Tasse.",
+    "ratioLabel": "Kaffee-Wasser-Verhältnis",
+    "tempLabel": "Temperatur",
+    "timeLabel": "Zubereitungszeit",
+    "grindLabel": "Empfohlener Mahlgrad"
+  },
+  "sensory": {
+    "badge": "Verkostungsnotizen",
+    "title": "Sensorische Architektur",
+    "subtitle": "Entdecken Sie die Nuancen, die jedes Mikrolot in der Tasse entfaltet.",
+    "acidity": "Säure",
+    "body": "Körper",
+    "sweetness": "Süße",
+    "aroma": "Aroma",
+    "finish": "Abgang"
+  },
+  "footer": {
+    "brandDesc": "Atelier seltener Spezialitätenkaffees aus extremen Höhenlagen an den Hängen des Pico da Bandeira, Serra do Caparaó. Präzise handwerkliche Röstung seit 1969.",
+    "navTitle": "Navigation",
+    "exploreTitle": "Kollektionen",
+    "curatorshipTitle": "Kuration & Zertifikate",
+    "scaDesc": "Bohnen geprüft nach Specialty Coffee Association (SCA) Standard mit über 86 Punkten.",
+    "rights": "© 2026 KDS Kaffeespezialitäten. Alle Rechte vorbehalten.",
+    "madeWith": "Mit handwerklicher Hingabe an Spitzenkaffee kreiert.",
+    "newsletterTitle": "Ernte-Depesche",
+    "newsletterDesc": "Erhalten Sie als Erste Benachrichtigungen über limitierte, nummerierte Mikrolots.",
+    "newsletterPlaceholder": "Ihre E-Mail-Adresse...",
+    "subscribe": "Anmelden"
+  },
+  "cart": {
+    "title": "Ihr Warenkorb",
+    "emptyTitle": "Ihr Warenkorb ist leer",
+    "emptyDesc": "Entdecken Sie unsere Hochlandkaffee-Auslese der Ernte 2024/2025.",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "shippingFree": "Kostenlos",
+    "total": "Gesamtsumme",
+    "checkout": "Zur Kasse Gehen",
+    "continueShopping": "Weiter Einkaufen",
+    "itemCount": "{{count}} Artikel",
+    "itemsCount": "{{count}} Artikel",
+    "remove": "Entfernen",
+    "grind": "Mahlgrad",
+    "quantity": "Menge"
   }
 }

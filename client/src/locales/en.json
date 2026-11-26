@@ -1,23 +1,191 @@
 {
-  "header": {
-    "home": "HOME",
-    "products": "PRODUCTS",
-    "kits": "KITS",
-    "about": "ABOUT US",
-    "policies": "POLICIES",
-    "contact": "CONTACT",
-    "hello": "Hello",
-    "user": "User",
-    "logout": "Logout",
+  "common": {
+    "currency": "USD",
+    "addToCart": "Add to Bag",
+    "buyNow": "Buy Now",
+    "viewProduct": "View Details",
+    "loading": "Loading...",
+    "close": "Close",
+    "back": "Back",
+    "explore": "Explore",
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "points": "Points",
+    "scaPoints": "SCA Points",
+    "limited": "Limited Edition",
+    "inStock": "In Stock",
+    "outOfStock": "Sold Out",
+    "whatsappConcierge": "Speak to Concierge",
+    "filter": "Filter",
+    "all": "All"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Coffees & Collection",
+    "kits": "Kits & Gifts",
+    "about": "Our Story",
+    "contact": "Atelier & Contact",
+    "policies": "Policies",
     "login": "Login",
-    "register": "Sign Up",
-    "quickContact": "Quick Contact"
+    "account": "Account",
+    "logout": "Logout",
+    "searchPlaceholder": "Search coffees, methods, notes...",
+    "searchTitle": "Search Catalog",
+    "bag": "Bag",
+    "emptyBag": "Your bag is empty",
+    "checkout": "Complete Order",
+    "soundActive": "Atelier Soundscape: Active",
+    "soundPaused": "Atelier Soundscape: Paused",
+    "menuTitle": "Architectural Navigation",
+    "menuSubtitle": "Atelier KDS Caparaó",
+    "selectLanguage": "Language / Idioma",
+    "selectRegion": "Select Region",
+    "items": {
+      "cafes": {
+        "title": "Specialty Coffees",
+        "subtitle": "Rare Beans and Roasts from Harvest 2024/2025"
+      },
+      "kits": {
+        "title": "Kits & Experiences",
+        "subtitle": "Exclusive Tasting & Gift Collections"
+      },
+      "lab": {
+        "title": "Brew Lab & Methods",
+        "subtitle": "Extraction Guide, Grind Sizes & Scientific Precision"
+      },
+      "terroir": {
+        "title": "Caparaó Terroir",
+        "subtitle": "Pico da Bandeira, 1,400m Altitude & Unique Climate"
+      },
+      "manifesto": {
+        "title": "Manifesto & History",
+        "subtitle": "Over Half a Century of Tradition Since 1969"
+      },
+      "concierge": {
+        "title": "Atelier Concierge",
+        "subtitle": "Private Consultation for Coffees and Events"
+      }
+    }
   },
   "hero": {
-    "title_part1": "Discover the world of ",
-    "title_highlight": "specialty coffees",
-    "subtitle": "A unique sensory experience. Single-origin coffees, carefully grown and precisely roasted.",
-    "explore": "Explore Coffees",
-    "history": "Discover Our History"
+    "provenanceOrigin": "ORIGIN: PEQUIÁ, IÚNA — ES, BRAZIL",
+    "provenanceTerroir": "PICO DA BANDEIRA TERROIR // 1,400M MASL",
+    "provenanceHarvest": "HARVEST 2024/2025 • LIMITED LOTS",
+    "eyebrow": "Atelier & Artisanal Roastery",
+    "since": "// SINCE 1969",
+    "titlePart1": "The Nobility of High-Altitude Coffees",
+    "titlePart2": "from Caparaó.",
+    "subtitle": "Cultivated on the slopes of Pico da Bandeira by the Dutra Family. Rare hand-picked beans grown above 1,350m with SCA scores of 86 to 88.5+ points, roasted on demand with scientific precision.",
+    "ctaHarvest": "Explore Harvest Coffees",
+    "ctaTerroir": "Discover the Terroir",
+    "metrics": {
+      "altitude": {
+        "label": "01. Terroir & Altitude",
+        "val": "1,350m — 1,450m",
+        "sub": "Pequiá, Iúna • Caparaó"
+      },
+      "sca": {
+        "label": "02. SCA Score",
+        "val": "86 to 88.5+ Points",
+        "sub": "Q-Grader Curation"
+      },
+      "process": {
+        "label": "03. Process & Harvest",
+        "val": "Selective Harvest",
+        "sub": "Raised Drying Beds"
+      },
+      "roast": {
+        "label": "04. Roast Profile",
+        "val": "Medium-Light",
+        "sub": "Weekly Roasts"
+      }
+    }
+  },
+  "brandStatement": {
+    "tagline": "Atelier Manifesto // 1969",
+    "titlePart1": "More than coffee. A heritage nurtured in the mountains",
+    "titlePart2": "since 1969.",
+    "narrative": "We invite you to slow down and experience the culmination of over half a century devoted to specialty coffee. Every cup is a pure celebration of Caparaó nobility.",
+    "ctaCatalog": "Explore Full Collection",
+    "ctaConcierge": "Speak to Concierge"
+  },
+  "terroir": {
+    "badge": "Volcanic Origin & Extreme Altitude",
+    "title": "The Sanctuary of Caparaó",
+    "subtitle": "Crystalline springs, morning mists, and cold nights above 1,400m create an incomparable slow maturation.",
+    "altitudeLabel": "Average Altitude",
+    "altitudeVal": "1,400 meters",
+    "solarLabel": "Sunlight & Wind",
+    "solarVal": "East / Southeast Face",
+    "soilLabel": "Soil & Microclimate",
+    "soilVal": "Rich in Rare Minerals",
+    "harvestLabel": "Harvesting",
+    "harvestVal": "Hand-Picked Bean by Bean"
+  },
+  "signature": {
+    "badge": "Reserve Selection",
+    "title": "Signature Collection",
+    "subtitle": "Exclusive lots with complex, internationally acclaimed sensory profiles.",
+    "filterAll": "All Lots",
+    "filterCans": "Collectible Tins",
+    "filterDrip": "Drip Coffee",
+    "filterCapsules": "Noble Capsules",
+    "filterKits": "Tasting Sets",
+    "viewDetails": "View Sensory Profile",
+    "quickAdd": "Add to Bag"
+  },
+  "story": {
+    "badge": "Our Heritage",
+    "title": "Three Generations of Hands Honoring the Land",
+    "p1": "The story of KDS intertwines with the evolution of mountain coffees in Brazil. Since 1969, our family has cultivated the steep slopes of Caparaó with an unshakeable conviction: excellence accepts no shortcuts.",
+    "p2": "Each lot results from selective hand harvesting, slow drying on raised beds windswept by National Park breezes, and precise roasting that preserves each variety genetic identity."
+  },
+  "brewLab": {
+    "badge": "Extraction Science",
+    "title": "Atelier Brew Lab",
+    "subtitle": "Calibrate grind size, water temperature, and timing to unlock extraordinary nuances from every bean.",
+    "ratioLabel": "Brew Ratio",
+    "tempLabel": "Temperature",
+    "timeLabel": "Brew Time",
+    "grindLabel": "Recommended Grind"
+  },
+  "sensory": {
+    "badge": "Tasting Notes",
+    "title": "Sensory Architecture",
+    "subtitle": "Discover the aromatic complexity each microlot reveals in the cup.",
+    "acidity": "Acidity",
+    "body": "Body",
+    "sweetness": "Sweetness",
+    "aroma": "Aroma",
+    "finish": "Finish"
+  },
+  "footer": {
+    "brandDesc": "Atelier of rare and high-altitude specialty coffees grown on the slopes of Pico da Bandeira, Serra do Caparaó. Artisanal scientific roasting since 1969.",
+    "navTitle": "Navigation",
+    "exploreTitle": "Collections",
+    "curatorshipTitle": "Curatorship & Certifications",
+    "scaDesc": "Audited beans under Specialty Coffee Association (SCA) protocol. Scores exceeding 86 points.",
+    "rights": "© 2026 KDS Special Coffees. All rights reserved.",
+    "madeWith": "Crafted with artisanal devotion to high-altitude coffee.",
+    "newsletterTitle": "Harvest Gazette",
+    "newsletterDesc": "Be the first to receive notifications of newly released, numbered microlots.",
+    "newsletterPlaceholder": "Your email address...",
+    "subscribe": "Subscribe"
+  },
+  "cart": {
+    "title": "Your Bag",
+    "emptyTitle": "Your bag is empty",
+    "emptyDesc": "Explore our selection of high-altitude coffees from Harvest 2024/2025.",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shippingFree": "Free",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "continueShopping": "Continue Shopping",
+    "itemCount": "{{count}} item",
+    "itemsCount": "{{count}} items",
+    "remove": "Remove",
+    "grind": "Grind",
+    "quantity": "Quantity"
   }
 }

@@ -1,23 +1,191 @@
 {
-  "header": {
-    "home": "HOME",
-    "products": "PRODUTOS",
-    "kits": "KITS",
-    "about": "SOBRE NÓS",
-    "policies": "POLÍTICAS",
-    "contact": "CONTATOS",
-    "hello": "Olá",
-    "user": "Usuário",
+  "common": {
+    "currency": "R$",
+    "addToCart": "Adicionar à Sacola",
+    "buyNow": "Comprar Agora",
+    "viewProduct": "Ver Detalhes",
+    "loading": "Carregando...",
+    "close": "Fechar",
+    "back": "Voltar",
+    "explore": "Explorar",
+    "learnMore": "Saiba Mais",
+    "readMore": "Ler Mais",
+    "points": "Pontos",
+    "scaPoints": "Pontos SCA",
+    "limited": "Edição Limitada",
+    "inStock": "Em Estoque",
+    "outOfStock": "Esgotado",
+    "whatsappConcierge": "Falar com Concierge",
+    "filter": "Filtrar",
+    "all": "Todos"
+  },
+  "nav": {
+    "home": "Início",
+    "products": "Cafés & Coleção",
+    "kits": "Kits & Presentes",
+    "about": "Nossa História",
+    "contact": "Atelier & Contato",
+    "policies": "Políticas",
+    "login": "Login",
+    "account": "Conta",
     "logout": "Sair",
-    "login": "Entrar",
-    "register": "Criar Conta",
-    "quickContact": "Contato Rápido"
+    "searchPlaceholder": "Buscar cafés, métodos, notas...",
+    "searchTitle": "Buscar no Catálogo",
+    "bag": "Sacola",
+    "emptyBag": "Sua sacola está vazia",
+    "checkout": "Finalizar Pedido",
+    "soundActive": "Atelier Soundscape: Ativo",
+    "soundPaused": "Atelier Soundscape: Pausado",
+    "menuTitle": "Navegação Arquitetural",
+    "menuSubtitle": "Atelier KDS Caparaó",
+    "selectLanguage": "Idioma / Language",
+    "selectRegion": "Selecione a Região",
+    "items": {
+      "cafes": {
+        "title": "Cafés Especiais",
+        "subtitle": "Grãos e Torras Raras da Safra 2024/2025"
+      },
+      "kits": {
+        "title": "Kits & Experiências",
+        "subtitle": "Coleções Exclusivas para Degustação e Presente"
+      },
+      "lab": {
+        "title": "Brew Lab & Métodos",
+        "subtitle": "Guia de Extração, Moagem e Precisão Científica"
+      },
+      "terroir": {
+        "title": "Terroir do Caparaó",
+        "subtitle": "Pico da Bandeira, 1.400m de Altitude e Clima Único"
+      },
+      "manifesto": {
+        "title": "Manifesto & História",
+        "subtitle": "Mais de Meio Século de Tradição desde 1969"
+      },
+      "concierge": {
+        "title": "Atelier Concierge",
+        "subtitle": "Consultoria Privada para Cafés e Eventos"
+      }
+    }
   },
   "hero": {
-    "title_part1": "Descubra o mundo dos ",
-    "title_highlight": "cafés especiais",
-    "subtitle": "Uma experiência sensorial única. Cafés de origem única, cultivados com cuidado e torrados com precisão.",
-    "explore": "Explorar Cafés",
-    "history": "Conheça Nossa História"
+    "provenanceOrigin": "ORIGEM: PEQUIÁ, IÚNA — ES",
+    "provenanceTerroir": "TERROIR PICO DA BANDEIRA // 1.400M MASL",
+    "provenanceHarvest": "SAFRA 2024/2025 • LOTES LIMITADOS",
+    "eyebrow": "Atelier & Torrefação Artesanal",
+    "since": "// DESDE 1969",
+    "titlePart1": "A Nobreza dos Cafés de Altitude",
+    "titlePart2": "do Caparaó.",
+    "subtitle": "Cultivados nas encostas do Pico da Bandeira pela Família Dutra. Grãos raros colhidos manualmente acima de 1.350m com pontuação SCA de 86 a 88.5+ pontos, torrados sob demanda com precisão científica.",
+    "ctaHarvest": "Explorar Cafés da Safra",
+    "ctaTerroir": "Conhecer o Terroir",
+    "metrics": {
+      "altitude": {
+        "label": "01. Terroir & Altitude",
+        "val": "1.350m — 1.450m",
+        "sub": "Pequiá, Iúna • Caparaó"
+      },
+      "sca": {
+        "label": "02. Pontuação SCA",
+        "val": "86 a 88.5+ Pontos",
+        "sub": "Curadoria Q-Grader"
+      },
+      "process": {
+        "label": "03. Processo & Safra",
+        "val": "Colheita Seletiva",
+        "sub": "Terreiro Suspenso"
+      },
+      "roast": {
+        "label": "04. Perfil de Torra",
+        "val": "Média-Clara",
+        "sub": "Torras Semanais"
+      }
+    }
+  },
+  "brandStatement": {
+    "tagline": "Manifesto de Ateliê // 1969",
+    "titlePart1": "Mais do que café. Uma história cultivada nas montanhas",
+    "titlePart2": "desde 1969.",
+    "narrative": "Convidamos você a desacelerar e experimentar o resultado de mais de meio século de devoção ao café especial. Cada xícara é a celebração pura da nobreza do Caparaó.",
+    "ctaCatalog": "Explorar Coleção Completa",
+    "ctaConcierge": "Falar com o Concierge"
+  },
+  "terroir": {
+    "badge": "Origem Vulcânica & Altitude Extrema",
+    "title": "O Santuário do Caparaó",
+    "subtitle": "Nascentes cristalinas, névoa matinal e noites gélidas a mais de 1.400m de altitude criam uma maturação lenta incomparável.",
+    "altitudeLabel": "Altitude Média",
+    "altitudeVal": "1.400 metros",
+    "solarLabel": "Insolação & Vento",
+    "solarVal": "Face Leste / Sudeste",
+    "soilLabel": "Solo & Microclima",
+    "soilVal": "Rico em Minerais Raros",
+    "harvestLabel": "Colheita",
+    "harvestVal": "Manual Grão a Grão"
+  },
+  "signature": {
+    "badge": "Seleção de Reserva",
+    "title": "Coleção de Assinatura",
+    "subtitle": "Lotes exclusivos com perfis sensoriais complexos, premiados internacionalmente.",
+    "filterAll": "Todos os Lotes",
+    "filterCans": "Latas Colecionáveis",
+    "filterDrip": "Drip Coffee",
+    "filterCapsules": "Cápsulas Nobres",
+    "filterKits": "Kits de Degustação",
+    "viewDetails": "Ver Perfil Sensorial",
+    "quickAdd": "Adicionar à Sacola"
+  },
+  "story": {
+    "badge": "Nossa Herança",
+    "title": "Três Gerações de Mãos que Honram a Terra",
+    "p1": "A história da KDS confunde-se com a própria evolução dos cafés de montanha no Brasil. Desde 1969, nossa família desbrava as encostas íngremes do Caparaó com uma convicção imutável: a excelência não aceita atalhos.",
+    "p2": "Cada lote é resultado de colheitas manuais seletivas, secagem em terreiros suspensos ventilados pelas brisas do Parque Nacional e torra precisa que preserva a identidade genética única de cada variedade."
+  },
+  "brewLab": {
+    "badge": "Ciência da Extração",
+    "title": "Atelier Brew Lab",
+    "subtitle": "Ajuste moagem, temperatura da água e tempo para extrair notas extraordinárias de cada grão.",
+    "ratioLabel": "Proporção Ideal",
+    "tempLabel": "Temperatura",
+    "timeLabel": "Tempo de Extração",
+    "grindLabel": "Moagem Recomendada"
+  },
+  "sensory": {
+    "badge": "Notas de Degustação",
+    "title": "Arquitetura Sensorial",
+    "subtitle": "Descubra a complexidade que cada microlote revela na xícara.",
+    "acidity": "Acidez",
+    "body": "Corpo",
+    "sweetness": "Doçura",
+    "aroma": "Aroma",
+    "finish": "Finalização"
+  },
+  "footer": {
+    "brandDesc": "Atelier de cafés raros e especiais de altitude cultivados nas encostas do Pico da Bandeira, Serra do Caparaó. Torrefação científica artesanal desde 1969.",
+    "navTitle": "Navegação",
+    "exploreTitle": "Coleções",
+    "curatorshipTitle": "Curadoria & Certificações",
+    "scaDesc": "Grãos auditados com protocolo Specialty Coffee Association (SCA). Pontuações acima de 86 pontos.",
+    "rights": "© 2026 KDS Cafés Especiais. Todos os direitos reservados.",
+    "madeWith": "Feito com devoção artesanal ao café de altitude.",
+    "newsletterTitle": "Boletim da Safra",
+    "newsletterDesc": "Receba em primeira mão notificações de novos lotes e microlotes numerados.",
+    "newsletterPlaceholder": "Seu e-mail...",
+    "subscribe": "Assinar"
+  },
+  "cart": {
+    "title": "Sua Sacola",
+    "emptyTitle": "Sua sacola está vazia",
+    "emptyDesc": "Explore nossa seleção de cafés de altitude da safra 2024/2025.",
+    "subtotal": "Subtotal",
+    "shipping": "Frete",
+    "shippingFree": "Grátis",
+    "total": "Total",
+    "checkout": "Avançar para Checkout",
+    "continueShopping": "Continuar Comprando",
+    "itemCount": "{{count}} item",
+    "itemsCount": "{{count}} itens",
+    "remove": "Remover",
+    "grind": "Moagem",
+    "quantity": "Quantidade"
   }
 }

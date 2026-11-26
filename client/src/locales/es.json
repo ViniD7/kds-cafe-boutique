@@ -1,23 +1,191 @@
 {
-  "header": {
-    "home": "INICIO",
-    "products": "PRODUCTOS",
-    "kits": "KITS",
-    "about": "NOSOTROS",
-    "policies": "POLÍTICAS",
-    "contact": "CONTACTO",
-    "hello": "Hola",
-    "user": "Usuario",
-    "logout": "Salir",
-    "login": "Ingresar",
-    "register": "Crear Cuenta",
-    "quickContact": "Contacto Rápido"
+  "common": {
+    "currency": "EUR",
+    "addToCart": "Añadir a la Bolsa",
+    "buyNow": "Comprar Ahora",
+    "viewProduct": "Ver Detalles",
+    "loading": "Cargando...",
+    "close": "Cerrar",
+    "back": "Volver",
+    "explore": "Explorar",
+    "learnMore": "Saber Más",
+    "readMore": "Leer Más",
+    "points": "Puntos",
+    "scaPoints": "Puntos SCA",
+    "limited": "Edición Limitada",
+    "inStock": "En Stock",
+    "outOfStock": "Agotado",
+    "whatsappConcierge": "Contactar Concierge",
+    "filter": "Filtrar",
+    "all": "Todos"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Cafés y Colección",
+    "kits": "Kits y Regalos",
+    "about": "Nuestra Historia",
+    "contact": "Atelier y Contacto",
+    "policies": "Políticas",
+    "login": "Iniciar Sesión",
+    "account": "Cuenta",
+    "logout": "Cerrar Sesión",
+    "searchPlaceholder": "Buscar cafés, métodos, notas...",
+    "searchTitle": "Buscar en Catálogo",
+    "bag": "Bolsa",
+    "emptyBag": "Tu bolsa está vacía",
+    "checkout": "Finalizar Pedido",
+    "soundActive": "Atelier Soundscape: Activo",
+    "soundPaused": "Atelier Soundscape: Pausado",
+    "menuTitle": "Navegación Arquitectónica",
+    "menuSubtitle": "Atelier KDS Caparaó",
+    "selectLanguage": "Idioma / Language",
+    "selectRegion": "Seleccionar Región",
+    "items": {
+      "cafes": {
+        "title": "Cafés de Especialidad",
+        "subtitle": "Granos y Tuestes Raros de Cosecha 2024/2025"
+      },
+      "kits": {
+        "title": "Kits y Experiencias",
+        "subtitle": "Colecciones Exclusivas de Degustación y Regalo"
+      },
+      "lab": {
+        "title": "Brew Lab y Métodos",
+        "subtitle": "Guía de Extracción, Molienda y Precisión Científica"
+      },
+      "terroir": {
+        "title": "Terroir de Caparaó",
+        "subtitle": "Pico da Bandeira, 1.400m de Altitud y Clima Único"
+      },
+      "manifesto": {
+        "title": "Manifiesto e Historia",
+        "subtitle": "Más de Medio Siglo de Tradición desde 1969"
+      },
+      "concierge": {
+        "title": "Atelier Concierge",
+        "subtitle": "Asesoría Privada para Cafés y Eventos"
+      }
+    }
   },
   "hero": {
-    "title_part1": "Descubre el mundo de los ",
-    "title_highlight": "cafés de especialidad",
-    "subtitle": "Una experiencia sensorial única. Cafés de origen único, cultivados con cuidado y tostados con precisión.",
-    "explore": "Explorar Cafés",
-    "history": "Conoce Nuestra Historia"
+    "provenanceOrigin": "ORIGEN: PEQUIÁ, IÚNA — ES, BRASIL",
+    "provenanceTerroir": "TERROIR PICO DA BANDEIRA // 1.400M MASL",
+    "provenanceHarvest": "COSECHA 2024/2025 • LOTES LIMITADOS",
+    "eyebrow": "Atelier y Tueste Artesanal",
+    "since": "// DESDE 1969",
+    "titlePart1": "La Nobleza de los Cafés de Altura",
+    "titlePart2": "del Caparaó.",
+    "subtitle": "Cultivados en las laderas del Pico da Bandeira por la Familia Dutra. Granos raros cosechados a mano por encima de 1.350m con puntaje SCA de 86 a 88.5+ puntos, tostados a demanda con precisión científica.",
+    "ctaHarvest": "Explorar Cafés de la Cosecha",
+    "ctaTerroir": "Descubrir el Terroir",
+    "metrics": {
+      "altitude": {
+        "label": "01. Terroir y Altitud",
+        "val": "1.350m — 1.450m",
+        "sub": "Pequiá, Iúna • Caparaó"
+      },
+      "sca": {
+        "label": "02. Puntuación SCA",
+        "val": "86 a 88.5+ Puntos",
+        "sub": "Curaduría Q-Grader"
+      },
+      "process": {
+        "label": "03. Proceso y Cosecha",
+        "val": "Cosecha Selectiva",
+        "sub": "Camas Suspendidas"
+      },
+      "roast": {
+        "label": "04. Perfil de Tueste",
+        "val": "Medio-Claro",
+        "sub": "Tuestes Semanales"
+      }
+    }
+  },
+  "brandStatement": {
+    "tagline": "Manifiesto de Atelier // 1969",
+    "titlePart1": "Más que café. Una historia cultivada en las montañas",
+    "titlePart2": "desde 1969.",
+    "narrative": "Le invitamos a desacelerar y experimentar el fruto de más de medio siglo de devoción al café especial. Cada taza es una celebración pura de la nobleza del Caparaó.",
+    "ctaCatalog": "Explorar Colección Completa",
+    "ctaConcierge": "Hablar con el Concierge"
+  },
+  "terroir": {
+    "badge": "Origen Volcánico y Altitud Extrema",
+    "title": "El Santuario de Caparaó",
+    "subtitle": "Manantiales cristalinos, niebla matinal y noches gélidas a más de 1.400m crean una maduración lenta sin igual.",
+    "altitudeLabel": "Altitud Promedio",
+    "altitudeVal": "1.400 metros",
+    "solarLabel": "Insolación y Viento",
+    "solarVal": "Cara Este / Sureste",
+    "soilLabel": "Suelo y Microclima",
+    "soilVal": "Rico en Minerales Raros",
+    "harvestLabel": "Cosecha",
+    "harvestVal": "Manual Grano a Grano"
+  },
+  "signature": {
+    "badge": "Selección de Reserva",
+    "title": "Colección de Firma",
+    "subtitle": "Lotes exclusivos con perfiles sensoriales complejos y premiados internacionalmente.",
+    "filterAll": "Todos los Lotes",
+    "filterCans": "Latas Coleccionables",
+    "filterDrip": "Drip Coffee",
+    "filterCapsules": "Cápsulas Nobles",
+    "filterKits": "Kits de Cata",
+    "viewDetails": "Ver Perfil Sensorial",
+    "quickAdd": "Añadir a la Bolsa"
+  },
+  "story": {
+    "badge": "Nuestra Herencia",
+    "title": "Tres Generaciones de Manos que Honran la Tierra",
+    "p1": "La historia de KDS se entrelaza con la evolución de los cafés de montaña en Brasil. Desde 1969, nuestra familia cultiva las empinadas laderas de Caparaó con una convicción inquebrantable: la excelencia no acepta atajos.",
+    "p2": "Cada lote es resultado de cosechas manuales selectivas, secado en camas elevadas mecidas por la brisa del Parque Nacional y tueste preciso que conserva la identidad genética de cada variedad."
+  },
+  "brewLab": {
+    "badge": "Ciencia de Extracción",
+    "title": "Atelier Brew Lab",
+    "subtitle": "Calibre molienda, temperatura del agua y tiempos para extraer notas extraordinarias de cada grano.",
+    "ratioLabel": "Proporción Ideal",
+    "tempLabel": "Temperatura",
+    "timeLabel": "Tiempo de Extracción",
+    "grindLabel": "Molienda Recomendada"
+  },
+  "sensory": {
+    "badge": "Notas de Cata",
+    "title": "Arquitectura Sensorial",
+    "subtitle": "Descubra la complejidad que cada microlote revela en la taza.",
+    "acidity": "Acidez",
+    "body": "Cuerpo",
+    "sweetness": "Dulzura",
+    "aroma": "Aroma",
+    "finish": "Final"
+  },
+  "footer": {
+    "brandDesc": "Atelier de cafés raros y especiales de altura cultivados en las faldas del Pico da Bandeira, Serra do Caparaó. Tueste artesanal científico desde 1969.",
+    "navTitle": "Navegación",
+    "exploreTitle": "Colecciones",
+    "curatorshipTitle": "Curaduría y Certificaciones",
+    "scaDesc": "Granos auditados bajo el protocolo Specialty Coffee Association (SCA). Puntuaciones superiores a 86 puntos.",
+    "rights": "© 2026 KDS Cafés Especiales. Todos los derechos reservados.",
+    "madeWith": "Hecho con devoción artesanal al café de altura.",
+    "newsletterTitle": "Boletín de la Cosecha",
+    "newsletterDesc": "Reciba en primicia noticias de nuevos microlotes numerados.",
+    "newsletterPlaceholder": "Su correo electrónico...",
+    "subscribe": "Suscribirse"
+  },
+  "cart": {
+    "title": "Su Bolsa",
+    "emptyTitle": "Su bolsa está vacía",
+    "emptyDesc": "Explore nuestra selección de cafés de altura de la cosecha 2024/2025.",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "shippingFree": "Gratis",
+    "total": "Total",
+    "checkout": "Proceder al Pago",
+    "continueShopping": "Seguir Comprando",
+    "itemCount": "{{count}} artículo",
+    "itemsCount": "{{count}} artículos",
+    "remove": "Eliminar",
+    "grind": "Molienda",
+    "quantity": "Cantidad"
   }
 }

@@ -29,7 +29,8 @@ export function createSlug(text: string): string {
     .replace(/\s+/g, '-');
 }
 
-const API_BASE_URL = import.meta.env.VITE_API_URL?.replace('/api', '') || 'http://localhost:5000';
+const defaultHost = typeof window !== 'undefined' && window.location.hostname ? window.location.hostname : 'localhost';
+const API_BASE_URL = import.meta.env.VITE_API_URL?.replace('/api', '') || `http://${defaultHost}:5000`;
 
 export function getImageUrl(path: string): string {
   // Check if the path is already a full URL

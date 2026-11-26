@@ -1,4 +1,5 @@
 import { useCart } from "@/context/CartContext";
+import { useTranslation } from "react-i18next";
 import { formatCurrency, formatWhatsAppMessage } from "@/lib/utils";
 import { Link, useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -9,6 +10,7 @@ interface CartDrawerProps {
 }
 
 const CartDrawer = ({ isOpen, onClose }: CartDrawerProps) => {
+  const { t } = useTranslation();
   const {
     getCartItemDetails,
     removeFromCart,
@@ -65,10 +67,10 @@ const CartDrawer = ({ isOpen, onClose }: CartDrawerProps) => {
               </span>
               <div>
                 <h2 className="font-serif text-lg text-paper-cream leading-tight">
-                  Sacola de Reserva
+                  {t("cart.title", "Sacola de Reserva")}
                 </h2>
                 <span className="text-[11px] text-paper-sand/50">
-                  {count} {count === 1 ? "item selecionado" : "itens selecionados"}
+                  {count} {count === 1 ? t("cart.itemCount", "item selecionado") : t("cart.itemsCount", "itens selecionados")}
                 </span>
               </div>
             </div>
@@ -109,10 +111,10 @@ const CartDrawer = ({ isOpen, onClose }: CartDrawerProps) => {
                   <span className="material-symbols-outlined text-[32px]">shopping_bag</span>
                 </div>
                 <h3 className="font-serif text-xl text-paper-cream font-normal mb-1">
-                  Sua sacola está vazia
+                  {t("cart.emptyTitle", "Sua sacola está vazia")}
                 </h3>
                 <p className="font-sans text-xs text-paper-sand/60 max-w-xs mb-6">
-                  Descubra os cafés raros da safra Caparaó e adicione frescor ao seu dia.
+                  {t("cart.emptyDesc", "Descubra os cafés raros da safra Caparaó e adicione frescor ao seu dia.")}
                 </p>
                 <button
                   onClick={onClose}
@@ -181,7 +183,7 @@ const CartDrawer = ({ isOpen, onClose }: CartDrawerProps) => {
           {cartItems.length > 0 && (
             <div className="p-5 border-t border-white/10 bg-[#161311] flex flex-col gap-3 font-mono">
               <div className="flex justify-between items-baseline">
-                <span className="text-xs text-paper-sand/60">Subtotal</span>
+                <span className="text-xs text-paper-sand/60">{t("cart.subtotal", "Subtotal")}</span>
                 <span className="font-mono text-xl font-bold text-paper-cream">
                   {formatCurrency(total)}
                 </span>

@@ -8,7 +8,8 @@ import {
   Order 
 } from '../types/api';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const defaultHost = typeof window !== 'undefined' && window.location.hostname ? window.location.hostname : 'localhost';
+const API_BASE_URL = import.meta.env.VITE_API_URL || `http://${defaultHost}:5000/api`;
 
 // Image cache to prevent redundant API calls
 const productCache = new Map<string, { data: Product[]; timestamp: number }>();

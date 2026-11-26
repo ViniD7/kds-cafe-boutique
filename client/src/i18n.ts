@@ -12,6 +12,9 @@ const resources = {
   'pt-BR': {
     translation: ptTranslation
   },
+  pt: {
+    translation: ptTranslation
+  },
   en: {
     translation: enTranslation
   },
@@ -32,7 +35,11 @@ i18n
   .init({
     resources,
     fallbackLng: 'pt-BR',
-    supportedLngs: ['pt-BR', 'en', 'es', 'de', 'fr'],
+    supportedLngs: ['pt-BR', 'pt', 'en', 'es', 'de', 'fr'],
+    detection: {
+      order: ['localStorage', 'navigator', 'htmlTag'],
+      caches: ['localStorage'],
+    },
     interpolation: {
       escapeValue: false // react already safes from xss
     }

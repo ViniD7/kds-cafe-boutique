@@ -1,23 +1,191 @@
 {
-  "header": {
-    "home": "ACCUEIL",
-    "products": "PRODUITS",
-    "kits": "COFFRETS",
-    "about": "À PROPOS",
-    "policies": "POLITIQUES",
-    "contact": "CONTACT",
-    "hello": "Bonjour",
-    "user": "Utilisateur",
-    "logout": "Déconnexion",
+  "common": {
+    "currency": "EUR",
+    "addToCart": "Ajouter au Panier",
+    "buyNow": "Acheter Maintenant",
+    "viewProduct": "Voir Détails",
+    "loading": "Chargement...",
+    "close": "Fermer",
+    "back": "Retour",
+    "explore": "Explorer",
+    "learnMore": "En Savoir Plus",
+    "readMore": "Lire la Suite",
+    "points": "Points",
+    "scaPoints": "Points SCA",
+    "limited": "Édition Limitée",
+    "inStock": "En Stock",
+    "outOfStock": "Épuisé",
+    "whatsappConcierge": "Contacter le Concierge",
+    "filter": "Filtrer",
+    "all": "Tous"
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Cafés & Collection",
+    "kits": "Coffrets & Cadeaux",
+    "about": "Notre Histoire",
+    "contact": "Atelier & Contact",
+    "policies": "Politiques",
     "login": "Connexion",
-    "register": "S'inscrire",
-    "quickContact": "Contact Rapide"
+    "account": "Compte",
+    "logout": "Déconnexion",
+    "searchPlaceholder": "Rechercher cafés, méthodes, arômes...",
+    "searchTitle": "Rechercher au Catalogue",
+    "bag": "Panier",
+    "emptyBag": "Votre panier est vide",
+    "checkout": "Finaliser la Commande",
+    "soundActive": "Atelier Soundscape: Actif",
+    "soundPaused": "Atelier Soundscape: En Pause",
+    "menuTitle": "Navigation Architecturale",
+    "menuSubtitle": "Atelier KDS Caparaó",
+    "selectLanguage": "Langue / Language",
+    "selectRegion": "Sélectionner Région",
+    "items": {
+      "cafes": {
+        "title": "Cafés de Spécialité",
+        "subtitle": "Grains Rares et Torréfactions de la Récolte 2024/2025"
+      },
+      "kits": {
+        "title": "Coffrets & Expériences",
+        "subtitle": "Collections Exclusives de Dégustation et Cadeaux"
+      },
+      "lab": {
+        "title": "Brew Lab & Méthodes",
+        "subtitle": "Guide d Extraction, Moutures & Précision Scientifique"
+      },
+      "terroir": {
+        "title": "Terroir du Caparaó",
+        "subtitle": "Pico da Bandeira, 1 400m d Altitude & Climat Unique"
+      },
+      "manifesto": {
+        "title": "Manifeste & Histoire",
+        "subtitle": "Plus d un Demi-Siècle de Tradition depuis 1969"
+      },
+      "concierge": {
+        "title": "Atelier Concierge",
+        "subtitle": "Consultation Privée pour Cafés et Événements"
+      }
+    }
   },
   "hero": {
-    "title_part1": "Découvrez le monde des ",
-    "title_highlight": "cafés de spécialité",
-    "subtitle": "Une expérience sensorielle unique. Des cafés d'origine unique, cultivés avec soin et torréfiés avec précision.",
-    "explore": "Explorer les Cafés",
-    "history": "Découvrir Notre Histoire"
+    "provenanceOrigin": "ORIGINE: PEQUIÁ, IÚNA — ES, BRÉSIL",
+    "provenanceTerroir": "TERROIR PICO DA BANDEIRA // 1 400M MASL",
+    "provenanceHarvest": "RÉCOLTE 2024/2025 • LOTS LIMITÉS",
+    "eyebrow": "Atelier & Torréfaction Artisanale",
+    "since": "// DEPUIS 1969",
+    "titlePart1": "La Noblesse des Cafés d Altitude",
+    "titlePart2": "du Caparaó.",
+    "subtitle": "Cultivés sur les pentes du Pico da Bandeira par la Famille Dutra. Grains rares cueillis à la main au-dessus de 1 350m avec un score SCA de 86 à 88,5+ points, torréfiés à la demande avec précision scientifique.",
+    "ctaHarvest": "Explorer les Cafés de la Récolte",
+    "ctaTerroir": "Découvrir le Terroir",
+    "metrics": {
+      "altitude": {
+        "label": "01. Terroir & Altitude",
+        "val": "1 350m — 1 450m",
+        "sub": "Pequiá, Iúna • Caparaó"
+      },
+      "sca": {
+        "label": "02. Score SCA",
+        "val": "86 à 88,5+ Points",
+        "sub": "Curation Q-Grader"
+      },
+      "process": {
+        "label": "03. Procédé & Récolte",
+        "val": "Récolte Sélective",
+        "sub": "Lits Africains Suspendus"
+      },
+      "roast": {
+        "label": "04. Profil de Torréfaction",
+        "val": "Moyenne-Claire",
+        "sub": "Torréfactions Hebdomadaires"
+      }
+    }
+  },
+  "brandStatement": {
+    "tagline": "Manifeste d Atelier // 1969",
+    "titlePart1": "Plus que du café. Une histoire enracinée dans les montagnes",
+    "titlePart2": "depuis 1969.",
+    "narrative": "Nous vous invitons à ralentir et savourer le fruit de plus d un demi-siècle de dévotion au café de spécialité. Chaque tasse est une célébration pure de la noblesse du Caparaó.",
+    "ctaCatalog": "Explorer la Collection Complète",
+    "ctaConcierge": "Parler au Concierge"
+  },
+  "terroir": {
+    "badge": "Origine Volcanique & Altitude Extrême",
+    "title": "Le Sanctuaire du Caparaó",
+    "subtitle": "Sources cristallines, brume matinale et nuits fraîches à plus de 1 400m favorisent une maturation lente incomparable.",
+    "altitudeLabel": "Altitude Moyenne",
+    "altitudeVal": "1 400 mètres",
+    "solarLabel": "Ensoleillement & Vent",
+    "solarVal": "Versant Est / Sud-Est",
+    "soilLabel": "Sol & Microclimat",
+    "soilVal": "Riche en Minéraux Rares",
+    "harvestLabel": "Récolte",
+    "harvestVal": "Cueillette Manuelle Grain par Grain"
+  },
+  "signature": {
+    "badge": "Sélection Réserve",
+    "title": "Collection Signature",
+    "subtitle": "Lots exclusifs aux profils aromatiques complexes primés à l échelle internationale.",
+    "filterAll": "Tous les Lots",
+    "filterCans": "Boîtes de Collection",
+    "filterDrip": "Drip Coffee",
+    "filterCapsules": "Capsules Nobles",
+    "filterKits": "Coffrets Dégustation",
+    "viewDetails": "Voir Profil Sensoriel",
+    "quickAdd": "Ajouter au Panier"
+  },
+  "story": {
+    "badge": "Notre Héritage",
+    "title": "Trois Générations de Mains Rendant Hommage à la Terre",
+    "p1": "L histoire de KDS s entremêle avec l essor des cafés d altitude au Brésil. Depuis 1969, notre famille cultive les versants escarpés du Caparaó avec une certitude inébranlable: l excellence n admet aucun compromis.",
+    "p2": "Chaque lot est issu de cueillettes manuelles sélectives, d un séchage sur lits suspendus aérés par les brises du Parc National et d une torréfaction précise qui préserve l identité génétique de chaque variété."
+  },
+  "brewLab": {
+    "badge": "Science de l Extraction",
+    "title": "Atelier Brew Lab",
+    "subtitle": "Calibrez mouture, température de l eau et temps pour révéler des notes extraordinaires dans chaque tasse.",
+    "ratioLabel": "Ratio d Extraction",
+    "tempLabel": "Température",
+    "timeLabel": "Temps d Extraction",
+    "grindLabel": "Mouture Conseillée"
+  },
+  "sensory": {
+    "badge": "Notes de Dégustation",
+    "title": "Architecture Sensorielle",
+    "subtitle": "Découvrez la richesse que chaque microlot révèle en tasse.",
+    "acidity": "Acidité",
+    "body": "Corps",
+    "sweetness": "Douceur",
+    "aroma": "Arôme",
+    "finish": "Finale"
+  },
+  "footer": {
+    "brandDesc": "Atelier de cafés rares et de haute altitude cultivés sur les contreforts du Pico da Bandeira, Serra do Caparaó. Torréfaction scientifique artisanale depuis 1969.",
+    "navTitle": "Navigation",
+    "exploreTitle": "Collections",
+    "curatorshipTitle": "Curation & Certifications",
+    "scaDesc": "Grains audités selon le protocole de la Specialty Coffee Association (SCA) avec des scores supérieurs à 86 points.",
+    "rights": "© 2026 KDS Cafés de Spécialité. Tous droits réservés.",
+    "madeWith": "Conçu avec une dévotion artisanale au café de haute montagne.",
+    "newsletterTitle": "Gazette de la Récolte",
+    "newsletterDesc": "Soyez le premier informé de la sortie de nos nouveaux microlots numérotés.",
+    "newsletterPlaceholder": "Votre adresse e-mail...",
+    "subscribe": "S inscrire"
+  },
+  "cart": {
+    "title": "Votre Panier",
+    "emptyTitle": "Votre panier est vide",
+    "emptyDesc": "Explorez notre sélection de cafés d altitude de la récolte 2024/2025.",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "shippingFree": "Gratuite",
+    "total": "Total",
+    "checkout": "Commander",
+    "continueShopping": "Poursuivre les Achats",
+    "itemCount": "{{count}} article",
+    "itemsCount": "{{count}} articles",
+    "remove": "Supprimer",
+    "grind": "Mouture",
+    "quantity": "Quantité"
   }
 }

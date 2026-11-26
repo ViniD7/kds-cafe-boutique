@@ -1,13 +1,16 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { useCart } from "@/context/CartContext";
 import { useAuth } from "@/context/AuthContext";
 import { motion, AnimatePresence } from "framer-motion";
 import Images from "@/Constants/Images/images";
 import CartDrawer from "../CartDrawer";
 import LanguageSwitcher from "../LanguageSwitcher/LanguageSwitcher";
+import AnimatedLogo from "../AnimatedLogo/AnimatedLogo";
 
 const Header = () => {
+  const { t } = useTranslation();
   const { getCartItemsCount } = useCart();
   const { user, isAuthenticated, logout } = useAuth();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -93,11 +96,11 @@ const Header = () => {
   };
 
   const navLinks = [
-    { id: "cafes", name: "Cafés Especiais", path: "/produtos", tag: "SCA 86+" },
-    { id: "kits", name: "Kits & Presentes", path: "/kits", tag: "Edições Raras" },
+    { id: "cafes", name: t("nav.products", "Cafés Especiais"), path: "/produtos", tag: "SCA 86+" },
+    { id: "kits", name: t("nav.kits", "Kits & Presentes"), path: "/kits", tag: "Edições Raras" },
     { id: "brew", name: "Brew Lab", path: "/#brew-lab", tag: "Guia de Preparo" },
-    { id: "historia", name: "Nossa História", path: "/sobre", tag: "Desde 1969" },
-    { id: "contato", name: "Concierge", path: "/contato", tag: "Atendimento" },
+    { id: "historia", name: t("nav.about", "Nossa História"), path: "/sobre", tag: "Desde 1969" },
+    { id: "contato", name: t("nav.contact", "Concierge"), path: "/contato", tag: "Atendimento" },
   ];
 
   const menuShowcaseData: Record<
@@ -168,30 +171,37 @@ const Header = () => {
           </div>
         )}
 
-        {/* HEADER MINIMALISTA PADRÃO ONYX COFFEE LAB */}
-        <div
-          className={`w-full transition-all duration-300 ${
-            isScrolled || (location.pathname !== "/" && location.pathname !== "/sobre")
-              ? "bg-[#0D0B0A]/95 backdrop-blur-md border-b border-white/10 py-2 sm:py-2.5"
-              : "bg-transparent hover:bg-[#0D0B0A]/85 backdrop-blur-[2px] hover:backdrop-blur-md py-2.5 sm:py-3 border-b border-transparent hover:border-white/5"
-          }`}
-        >
-          <div className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between">
+        {/* HEADER MINIMALISTA PADRÃO ONYX COFFEE LAB COM DEGRADÊ ULTRA FLUIDO */}
+        <div className="relative w-full py-2 sm:py-2.5 transition-all duration-300">
+          {/* CAMADA DEGRADÊ SCRIM ULTRA FLUIDO QUE VAI DESAPARECENDO SUAVEMENTE */}
+          <div
+            className={`absolute inset-x-0 top-0 h-[150%] pointer-events-none transition-opacity duration-700 ease-out ${isScrolled || (location.pathname !== "/" && location.pathname !== "/sobre")
+              ? "opacity-100"
+              : "opacity-0"
+              }`}
+            style={{
+              background:
+                "linear-gradient(to bottom, rgba(13, 11, 10, 0.95) 0%, rgba(13, 11, 10, 0.80) 25%, rgba(13, 11, 10, 0.50) 50%, rgba(13, 11, 10, 0.22) 72%, rgba(13, 11, 10, 0.06) 88%, rgba(13, 11, 10, 0) 100%)",
+            }}
+          />
+
+          <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between">
             {/* ESQUERDA: LOGO / MONOGRAMA MINIMALISTA ONYX STYLE */}
             <Link
               to="/"
               className="flex items-center gap-2.5 group focus:outline-none"
               aria-label="KDS Café Boutique - Início"
             >
-              <img
-                src={Images.logoKDS}
-                alt="KDS Café Boutique"
-                className="h-8 sm:h-12 w-auto object-contain filter brightness-110 transition-transform duration-300 group-hover:scale-105"
-              />
+              <AnimatedLogo className="h-8 sm:h-12 w-auto" />
             </Link>
 
             {/* DIREITA: BUSCA, SOUNDSCAPE, LOGIN, BAG E HAMBURGER MENU (EXATAMENTE COMO NA REFERÊNCIA ONYX) */}
+
             <div className="flex items-center gap-3 sm:gap-6">
+              {/* SELETOR DE IDIOMA / LANGUAGE */}
+              <div className="flex items-center">
+                <LanguageSwitcher />
+              </div>
               {/* BUSCA / LUPA */}
               <button
                 type="button"
@@ -242,20 +252,22 @@ const Header = () => {
                 </div>
               </button>
 
+
+
               {/* LOGIN / CONTA */}
               {isAuthenticated ? (
                 <Link
                   to="/profile"
                   className="font-mono text-xs uppercase tracking-[0.15em] text-paper-cream/90 hover:text-gold-bright transition-colors"
                 >
-                  {user?.name ? user.name.split(" ")[0].toUpperCase() : "CONTA"}
+                  {user?.name ? user.name.split(" ")[0].toUpperCase() : t("nav.account", "CONTA")}
                 </Link>
               ) : (
                 <Link
                   to="/login"
                   className="font-mono text-xs uppercase tracking-[0.15em] text-paper-cream/90 hover:text-gold-bright transition-colors"
                 >
-                  LOGIN
+                  {t("nav.login", "LOGIN")}
                 </Link>
               )}
 
@@ -323,14 +335,14 @@ const Header = () => {
                   autoFocus
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Buscar café por variedade (Catuaí, Arara), método (V60, Drip), nota sensorial..."
+                  placeholder={t("nav.searchPlaceholder", "Buscar café por variedade (Catuaí, Arara), método (V60, Drip), nota sensorial...")}
                   className="w-full bg-transparent border-none text-xs sm:text-sm font-mono text-paper-cream placeholder:text-paper-sand/40 focus:outline-none"
                 />
                 <button
                   type="submit"
                   className="px-4 py-1.5 bg-gold-burnished hover:bg-gold-bright text-[#0D0B0A] font-mono text-xs uppercase font-bold"
                 >
-                  Buscar
+                  {t("common.filter", "Buscar")}
                 </button>
                 <button
                   type="button"
@@ -360,7 +372,7 @@ const Header = () => {
               <div className="w-full lg:w-1/2 flex flex-col justify-between space-y-6">
                 <div>
                   <div className="font-mono text-[10.5px] uppercase tracking-[0.25em] text-gold-bright mb-6 pb-2 border-b border-white/10 flex justify-between">
-                    <span>Índice do Atelier KDS</span>
+                    <span>{t("nav.menuTitle", "Índice do Atelier KDS")}</span>
                     <span>Caparaó Capixaba // 1969</span>
                   </div>
 
@@ -414,7 +426,7 @@ const Header = () => {
                     </span>
                     <div>
                       <span className="font-mono text-[9px] uppercase tracking-widest text-gold-bright block">
-                        Concierge Privado
+                        {t("common.whatsappConcierge", "Concierge Privado")}
                       </span>
                       <span className="font-sans text-xs text-paper-cream font-medium">
                         +55 (28) 99992-1033
@@ -425,10 +437,10 @@ const Header = () => {
                   <div className="p-4 bg-white/5 border border-white/10 flex items-center justify-between">
                     <div>
                       <span className="font-mono text-[9px] uppercase tracking-widest text-gold-bright block">
-                        Idioma / Language
+                        {t("nav.selectLanguage", "Idioma / Language")}
                       </span>
                       <span className="font-sans text-xs text-paper-cream font-medium">
-                        Selecione a Região
+                        {t("nav.selectRegion", "Selecione a Região")}
                       </span>
                     </div>
                     <LanguageSwitcher />

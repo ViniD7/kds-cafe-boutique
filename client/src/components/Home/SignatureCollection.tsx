@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
 import { useCart } from "@/context/CartContext";
 import { formatCurrency } from "@/lib/utils";
 import { toast } from "sonner";
@@ -98,6 +100,7 @@ const SIGNATURE_PRODUCTS: SignatureProduct[] = [
 ];
 
 export const SignatureCollection = () => {
+  const { t } = useTranslation();
   const [activeTab, setActiveTab] = useState<"all" | "latas" | "saches" | "praticidade">("all");
   const [hoveredProductId, setHoveredProductId] = useState<string | null>(null);
   const { addToCart } = useCart();
@@ -123,7 +126,13 @@ export const SignatureCollection = () => {
     >
       <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-6 sm:gap-8 pb-6 sm:pb-8 border-b border-white/10">
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 1.2, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
+          className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-6 sm:gap-8 pb-6 sm:pb-8 border-b border-white/10"
+        >
           <div>
             <div className="flex items-center gap-3 mb-2.5 sm:mb-3">
               <span className="w-2.5 h-2.5 bg-gold-bright" />
@@ -139,10 +148,10 @@ export const SignatureCollection = () => {
           {/* Minimalist Filter Tabs com scroll horizontal suave no mobile */}
           <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none w-full md:w-auto">
             {[
-              { id: "all", label: "Todos os Lotes" },
-              { id: "latas", label: "Latas" },
+              { id: "all", label: t("signature.filterAll", "Todos os Lotes") },
+              { id: "latas", label: t("signature.filterCans", "Latas") },
               { id: "saches", label: "Pacotes Pouch" },
-              { id: "praticidade", label: "Drip Coffee" },
+              { id: "praticidade", label: t("signature.filterDrip", "Drip Coffee") },
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -157,7 +166,7 @@ export const SignatureCollection = () => {
               </button>
             ))}
           </div>
-        </div>
+        </motion.div>
 
         {/* ONYX BENTO GRID STAGE */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-5 sm:gap-6 items-stretch">

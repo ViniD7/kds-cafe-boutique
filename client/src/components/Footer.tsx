@@ -1,7 +1,9 @@
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import Images from "@/Constants/Images/images";
 
 const Footer = () => {
+  const { t } = useTranslation();
   const year = new Date().getFullYear();
 
   return (
@@ -37,20 +39,22 @@ const Footer = () => {
             </Link>
 
             <p className="font-sans text-xs text-paper-sand/70 max-w-sm font-light leading-relaxed">
-              Tradição familiar iniciada em 1969 nas encostas do Pico da Bandeira. Grãos raros de
-              altitude extrema colhidos à mão e torrados sob demanda com rigor sensorial de ateliê.
+              {t(
+                "footer.brandDesc",
+                "Tradição familiar iniciada em 1969 nas encostas do Pico da Bandeira. Grãos raros de altitude extrema colhidos à mão e torrados sob demanda com rigor sensorial de ateliê."
+              )}
             </p>
 
             <div className="flex items-center gap-2 pt-2 text-gold-bright font-mono text-xs">
               <span className="material-symbols-outlined text-[16px]">verified</span>
-              <span>Torras Semanais sob Demanda • SCA 86 a 88.5+</span>
+              <span>{t("footer.scaDesc", "Torras Semanais sob Demanda • SCA 86 a 88.5+")}</span>
             </div>
           </div>
 
           {/* Navigation Links (3 Cols) */}
           <div className="lg:col-span-3 flex flex-col gap-3">
             <span className="font-mono text-xs uppercase tracking-[0.2em] text-gold-bright font-bold">
-              Coleções &amp; Atelier
+              {t("footer.exploreTitle", "Coleções & Atelier")}
             </span>
             <ul className="space-y-2 font-mono text-xs text-paper-sand/70">
               <li>
@@ -95,7 +99,7 @@ const Footer = () => {
           {/* Concierge & Contact (4 Cols) */}
           <div className="lg:col-span-4 flex flex-col gap-3">
             <span className="font-mono text-xs uppercase tracking-[0.2em] text-gold-bright font-bold">
-              Concierge &amp; Atendimento
+              {t("footer.curatorshipTitle", "Concierge & Atendimento")}
             </span>
             <ul className="space-y-3 font-mono text-xs text-paper-sand/70">
               <li>
@@ -136,7 +140,7 @@ const Footer = () => {
 
         {/* Bottom Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-paper-sand/50">
-          <p>© {year} KDS Cafés Especiais. Todos os direitos reservados.</p>
+          <p>© {year} {t("footer.rights", "KDS Cafés Especiais. Todos os direitos reservados.")}</p>
           <div className="flex items-center gap-4">
             <Link to="/politicas" className="hover:text-gold-bright transition-colors">
               Políticas de Envio

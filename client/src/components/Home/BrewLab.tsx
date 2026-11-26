@@ -1,10 +1,13 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
+import DrawnIcon from "../AnimatedIcons/DrawnIcon";
 
 interface BrewMethod {
   id: string;
   name: string;
-  icon: string;
+  icon: "v60" | "prensa" | "drip" | "espresso";
   ratio: string;
   defaultCoffee: number;
   multiplier: number;
@@ -19,7 +22,7 @@ const BREW_METHODS: BrewMethod[] = [
   {
     id: "v60",
     name: "Hario V60 / Filtrado",
-    icon: "coffee_maker",
+    icon: "v60",
     ratio: "1:16",
     defaultCoffee: 20,
     multiplier: 16,
@@ -37,7 +40,7 @@ const BREW_METHODS: BrewMethod[] = [
   {
     id: "prensa",
     name: "Prensa Francesa",
-    icon: "filter_vintage",
+    icon: "prensa",
     ratio: "1:15",
     defaultCoffee: 30,
     multiplier: 15,
@@ -55,7 +58,7 @@ const BREW_METHODS: BrewMethod[] = [
   {
     id: "drip",
     name: "Drip Coffee Bag",
-    icon: "local_cafe",
+    icon: "drip",
     ratio: "1:13",
     defaultCoffee: 10,
     multiplier: 13,
@@ -73,7 +76,7 @@ const BREW_METHODS: BrewMethod[] = [
   {
     id: "espresso",
     name: "Espresso Moderno",
-    icon: "water_drop",
+    icon: "espresso",
     ratio: "1:2.2",
     defaultCoffee: 18,
     multiplier: 2.2,
@@ -91,6 +94,7 @@ const BREW_METHODS: BrewMethod[] = [
 ];
 
 export const BrewLab = () => {
+  const { t } = useTranslation();
   const [selectedMethodId, setSelectedMethodId] = useState("v60");
   const [coffeeGrams, setCoffeeGrams] = useState(20);
 
@@ -110,42 +114,54 @@ export const BrewLab = () => {
     >
       <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-6 sm:gap-8 pb-6 sm:pb-8 border-b border-white/10">
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 1.2, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
+          className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12 gap-6 sm:gap-8 pb-6 sm:pb-8 border-b border-white/10"
+        >
           <div>
             <div className="flex items-center gap-3 mb-2.5 sm:mb-3">
               <span className="w-2.5 h-2.5 bg-gold-bright" />
               <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold-bright font-bold">
-                KDS Extraction Laboratory
+                {t("brewLab.badge", "KDS Extraction Laboratory")}
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl text-paper-cream font-normal">
-              Onyx-Standard <span className="italic text-gold-bright">Brew Lab</span>
+              {t("brewLab.title", "Onyx-Standard Brew Lab")}
             </h2>
           </div>
           <p className="font-sans text-xs sm:text-sm text-paper-sand/70 max-w-md font-light leading-relaxed">
-            A extração perfeita é uma ciência exata. Selecione seu método e calibre a proporção áurea
-            de grãos para extrair toda a complexidade sensorial do terroir do Caparaó.
+            {t(
+              "brewLab.subtitle",
+              "A extração perfeita é uma ciência exata. Selecione seu método e calibre a proporção áurea de grãos para extrair toda a complexidade sensorial do terroir do Caparaó."
+            )}
           </p>
-        </div>
+        </motion.div>
 
         {/* METHOD SELECTOR TABS */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-3 mb-8 sm:mb-12">
-          {BREW_METHODS.map((method) => {
+          {BREW_METHODS.map((method, idx) => {
             const isSelected = method.id === selectedMethodId;
             return (
-              <button
+              <motion.button
                 key={method.id}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ delay: 0.5 + idx * 0.16, duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
                 onClick={() => handleSelectMethod(method)}
-                className={`p-3.5 sm:p-5 text-left transition-all border flex flex-col justify-between ${
+                className={`p-3.5 sm:p-5 text-left transition-all duration-300 border flex flex-col justify-between group ${
                   isSelected
                     ? "bg-[#161311] border-gold-bright text-paper-cream shadow-xl"
                     : "bg-white/[0.02] border-white/10 text-paper-sand/60 hover:border-white/30 hover:text-paper-cream"
                 }`}
               >
                 <div className="flex items-center justify-between mb-3 sm:mb-4">
-                  <span className="material-symbols-outlined text-[20px] sm:text-[24px] text-gold-bright">
-                    {method.icon}
-                  </span>
+                  <div className="w-7 h-7 flex items-center justify-center text-gold-bright group-hover:scale-105 transition-transform duration-500">
+                    <DrawnIcon name={method.icon} delay={0.75 + idx * 0.16} duration={2.4} className="w-6 h-6 text-gold-bright" />
+                  </div>
                   <span className="font-mono text-[9px] sm:text-[10px] uppercase tracking-wider text-gold-bright/70">
                     {method.ratio}
                   </span>
@@ -158,13 +174,19 @@ export const BrewLab = () => {
                     Tempo: {method.time}
                   </span>
                 </div>
-              </button>
+              </motion.button>
             );
           })}
         </div>
 
         {/* DYNAMIC CALCULATOR & PARAMETERS STAGE */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 1.2, delay: 0.55, ease: [0.16, 1, 0.3, 1] }}
+          className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start"
+        >
           {/* LEFT: RATIO CALCULATOR */}
           <div className="lg:col-span-5 bg-[#161311] border border-white/10 p-5 sm:p-8 flex flex-col justify-between">
             <div>
@@ -294,7 +316,7 @@ export const BrewLab = () => {
               ))}
             </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
 
 interface SensoryProfile {
   id: string;
@@ -61,6 +62,7 @@ const SENSORY_PROFILES: SensoryProfile[] = [
 ];
 
 export const SensoryExperience = () => {
+  const { t } = useTranslation();
   const [selectedProfile, setSelectedProfile] = useState<SensoryProfile>(SENSORY_PROFILES[0]);
 
   const cx = 160;
@@ -90,11 +92,11 @@ export const SensoryExperience = () => {
   };
 
   const axisLabels = [
-    { label: "Doçura Natural", sub: `${selectedProfile.sweetness}/10` },
-    { label: "Aroma & Fragrância", sub: `${selectedProfile.aroma}/10` },
-    { label: "Finalização", sub: `${selectedProfile.finish}/10` },
-    { label: "Corpo & Densidade", sub: `${selectedProfile.body}/10` },
-    { label: "Acidez Málica", sub: `${selectedProfile.acidity}/10` },
+    { label: t("sensory.sweetness", "Doçura Natural"), sub: `${selectedProfile.sweetness}/10` },
+    { label: t("sensory.aroma", "Aroma & Fragrância"), sub: `${selectedProfile.aroma}/10` },
+    { label: t("sensory.finish", "Finalização"), sub: `${selectedProfile.finish}/10` },
+    { label: t("sensory.body", "Corpo & Densidade"), sub: `${selectedProfile.body}/10` },
+    { label: t("sensory.acidity", "Acidez Málica"), sub: `${selectedProfile.acidity}/10` },
   ];
 
   return (
@@ -106,16 +108,18 @@ export const SensoryExperience = () => {
             <div className="flex items-center gap-3 mb-2.5 sm:mb-3">
               <span className="w-2.5 h-2.5 bg-gold-bright" />
               <span className="font-mono text-xs uppercase tracking-[0.25em] text-gold-bright font-bold">
-                Metodologia Sensorial SCA // Análise de Laboratório
+                {t("sensory.badge", "Metodologia Sensorial SCA // Análise de Laboratório")}
               </span>
             </div>
             <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl text-paper-cream font-normal">
-              A Anatomia do <span className="italic text-gold-bright">Sabor</span>
+              {t("sensory.title", "A Anatomia do Sabor")}
             </h2>
           </div>
           <p className="font-sans text-xs sm:text-sm text-paper-sand/70 max-w-md font-light leading-relaxed">
-            Cada microlote possui uma assinatura biométrica única desenvolvida pela altitude e
-            pós-colheita. Explore o radar sensorial interativo.
+            {t(
+              "sensory.subtitle",
+              "Cada microlote possui uma assinatura biométrica única desenvolvida pela altitude e pós-colheita. Explore o radar sensorial interativo."
+            )}
           </p>
         </div>
 
