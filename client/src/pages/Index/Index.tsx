@@ -7,6 +7,7 @@ import BrewLab from "@/components/Home/BrewLab";
 import ArtOfCoffee from "@/components/Home/ArtOfCoffee";
 import SensoryExperience from "@/components/Home/SensoryExperience";
 import BeyondCoffee from "@/components/Home/BeyondCoffee";
+import LocationsSection from "@/components/locations/LocationsSection";
 import BrandStatement from "@/components/Home/BrandStatement";
 import { toast } from "sonner";
 
@@ -48,7 +49,10 @@ const Index = () => {
       {/* SECTION 08 — BEYOND COFFEE (GASTRONOMIC COOKIE CUPS) */}
       <BeyondCoffee />
 
-      {/* SECTION 09 — FINAL BRAND STATEMENT */}
+      {/* SECTION 09 — INTERACTIVE LOCATIONS & TERROIR ROUTE (MAPLIBRE GL) */}
+      <LocationsSection />
+
+      {/* SECTION 10 — FINAL BRAND STATEMENT */}
       <BrandStatement />
 
       {/* ATELIER NEWSLETTER DISPATCH - ONYX MINIMAL ARCHITECTURAL */}
