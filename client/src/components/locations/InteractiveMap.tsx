@@ -28,31 +28,72 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
 
     const initialLocation = locations.find((l) => l.id === "origin") || locations[0];
 
-    const mapStyle: maplibregl.StyleSpecification = {
-      version: 8,
-      sources: {
-        "carto-dark": {
-          type: "raster",
-          tiles: [
-            "https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png",
-            "https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png",
-            "https://c.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png",
+    const cartoApiKey = import.meta.env.VITE_CARTO_API_KEY;
+
+    // Use CARTO if an API key is configured, or ESRI Dark Canvas (100% free, dark, without watermark)
+    const mapStyle: maplibregl.StyleSpecification = cartoApiKey
+      ? {
+          version: 8,
+          sources: {
+            "carto-dark": {
+              type: "raster",
+              tiles: [
+                `https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png?api_key=${cartoApiKey}`,
+                `https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png?api_key=${cartoApiKey}`,
+                `https://c.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png?api_key=${cartoApiKey}`,
+              ],
+              tileSize: 256,
+              attribution:
+                '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/" target="_blank" rel="noopener">CARTO</a>',
+            },
+          },
+          layers: [
+            {
+              id: "carto-dark-layer",
+              type: "raster",
+              source: "carto-dark",
+              minzoom: 0,
+              maxzoom: 20,
+            },
           ],
-          tileSize: 256,
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/" target="_blank" rel="noopener">CARTO</a>',
-        },
-      },
-      layers: [
-        {
-          id: "carto-dark-layer",
-          type: "raster",
-          source: "carto-dark",
-          minzoom: 0,
-          maxzoom: 20,
-        },
-      ],
-    };
+        }
+      : {
+          version: 8,
+          sources: {
+            "esri-dark-base": {
+              type: "raster",
+              tiles: [
+                "https://services.arcgisonline.com/arcgis/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+              ],
+              tileSize: 256,
+              attribution:
+                '&copy; <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a> &copy; OpenStreetMap contributors',
+            },
+            "esri-dark-reference": {
+              type: "raster",
+              tiles: [
+                "https://services.arcgisonline.com/arcgis/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
+              ],
+              tileSize: 256,
+            },
+          },
+          layers: [
+            {
+              id: "esri-dark-base-layer",
+              type: "raster",
+              source: "esri-dark-base",
+              minzoom: 0,
+              maxzoom: 18,
+            },
+            {
+              id: "esri-dark-reference-layer",
+              type: "raster",
+              source: "esri-dark-reference",
+              minzoom: 0,
+              maxzoom: 18,
+            },
+          ],
+        };
 
     const map = new maplibregl.Map({
       container: mapContainerRef.current,
