@@ -28,72 +28,36 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
 
     const initialLocation = locations.find((l) => l.id === "origin") || locations[0];
 
-    const cartoApiKey = import.meta.env.VITE_CARTO_API_KEY;
+    const cartoApiKey =
+      import.meta.env.VITE_CARTO_API_KEY || "cb1_5go2_1_1a31ff4b17859502ef9e269d";
 
-    // Use CARTO if an API key is configured, or ESRI Dark Canvas (100% free, dark, without watermark)
-    const mapStyle: maplibregl.StyleSpecification = cartoApiKey
-      ? {
-          version: 8,
-          sources: {
-            "carto-dark": {
-              type: "raster",
-              tiles: [
-                `https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png?api_key=${cartoApiKey}`,
-                `https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png?api_key=${cartoApiKey}`,
-                `https://c.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png?api_key=${cartoApiKey}`,
-              ],
-              tileSize: 256,
-              attribution:
-                '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/" target="_blank" rel="noopener">CARTO</a>',
-            },
-          },
-          layers: [
-            {
-              id: "carto-dark-layer",
-              type: "raster",
-              source: "carto-dark",
-              minzoom: 0,
-              maxzoom: 20,
-            },
+    // CARTO Dark Matter Raster (High-DPI @2x Retina) authenticated with official key parameter
+    const mapStyle: maplibregl.StyleSpecification = {
+      version: 8,
+      sources: {
+        "carto-dark": {
+          type: "raster",
+          tiles: [
+            `https://a.basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}@2x.png?key=${cartoApiKey}`,
+            `https://b.basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}@2x.png?key=${cartoApiKey}`,
+            `https://c.basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}@2x.png?key=${cartoApiKey}`,
+            `https://d.basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}@2x.png?key=${cartoApiKey}`,
           ],
-        }
-      : {
-          version: 8,
-          sources: {
-            "esri-dark-base": {
-              type: "raster",
-              tiles: [
-                "https://services.arcgisonline.com/arcgis/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
-              ],
-              tileSize: 256,
-              attribution:
-                '&copy; <a href="https://www.esri.com/" target="_blank" rel="noopener">Esri</a> &copy; OpenStreetMap contributors',
-            },
-            "esri-dark-reference": {
-              type: "raster",
-              tiles: [
-                "https://services.arcgisonline.com/arcgis/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
-              ],
-              tileSize: 256,
-            },
-          },
-          layers: [
-            {
-              id: "esri-dark-base-layer",
-              type: "raster",
-              source: "esri-dark-base",
-              minzoom: 0,
-              maxzoom: 18,
-            },
-            {
-              id: "esri-dark-reference-layer",
-              type: "raster",
-              source: "esri-dark-reference",
-              minzoom: 0,
-              maxzoom: 18,
-            },
-          ],
-        };
+          tileSize: 256,
+          attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/" target="_blank" rel="noopener">CARTO</a>',
+        },
+      },
+      layers: [
+        {
+          id: "carto-dark-layer",
+          type: "raster",
+          source: "carto-dark",
+          minzoom: 0,
+          maxzoom: 20,
+        },
+      ],
+    };
 
     const map = new maplibregl.Map({
       container: mapContainerRef.current,
@@ -122,7 +86,7 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
       const discEl = document.createElement("span");
       discEl.className = "kds-marker-disc";
 
-      // SVG icon
+      // SVG icon: mountain for origin, cup for cafe
       const svgIcon = isOrigin
         ? `<svg class="kds-marker-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20L9 10L14 17L17 12L21 20H3Z"/><path d="M12 3V6"/></svg>`
         : `<svg class="kds-marker-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V17C6 19 8 20 10 20H14C16 20 18 19 18 17V9H6Z"/><path d="M18 11H20C21 11 22 12 22 13V14C22 15 21 16 20 16H18"/><path d="M8 5C8 5 9 3 10 3M12 5C12 5 13 3 14 3"/></svg>`;
